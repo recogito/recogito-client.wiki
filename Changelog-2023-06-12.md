@@ -9,4 +9,4 @@
   * __No avatar__ if the anonymous author is not currently present 
 * Updates due to __DB schema changes__ - layers now support n-to-m relations to contexts
 * __Privacy enhancement__: body content (comments!) is no longer broadcast through the realtime ephemeral channel (which cannot be covered through Supabase auth). Instead, body content is __only__ broadcast through CDC change events, which are covered by our access policies.
-* __Feautre: Private Annotations__ (beta!)
+* __Feature: Private Annotations__ (beta!)

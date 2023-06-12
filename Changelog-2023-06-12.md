@@ -18,10 +18,6 @@
 * UI Design 
   * __Annotation Popup design__ - see below.
 
-<img width="493" alt="popup-v3" src="https://github.com/recogito/unnamed-frontend/assets/470971/4202c4d3-f9e3-4cbc-bc2b-728cd9530cfb">
-
-<img width="493" alt="popup-private-v1" src="https://github.com/recogito/unnamed-frontend/assets/470971/baf89065-71c9-44df-b4ea-037856aa2eec">
-
 ### Next Steps
 
 * Document upload
@@ -29,3 +25,5 @@
   * Localization
   * Popup
 * Making UI sensitive to current user's permissions
+
+<img width="493" alt="popup-v3" src="https://github.com/recogito/unnamed-frontend/assets/470971/4202c4d3-f9e3-4cbc-bc2b-728cd9530cfb"> <img width="493" alt="popup-private-v1" src="https://github.com/recogito/unnamed-frontend/assets/470971/baf89065-71c9-44df-b4ea-037856aa2eec">

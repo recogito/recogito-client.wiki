@@ -11,6 +11,7 @@
 * __Privacy enhancement__: body content (comments!) is no longer broadcast through the realtime ephemeral channel (which cannot be covered through Supabase auth). Instead, body content is __only__ broadcast through CDC change events, which are covered by our access policies.
 * __Feature: Private Annotations__ (beta!)
 * __Annotation Popup design__ - see below.
+* __Access permissions/PG RLS deployed__ (?)
 * __Design discussions on document upload__.
 
 <img width="493" alt="popup-v3" src="https://github.com/recogito/unnamed-frontend/assets/470971/4202c4d3-f9e3-4cbc-bc2b-728cd9530cfb">
